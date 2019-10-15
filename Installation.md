@@ -23,6 +23,8 @@ Now install the Python modules for TensorFlow.
     # Install NVIDIA TensorFlow with GPU support for Nano and Xavier.
     pip install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v42 tensorflow-gpu
 
+See https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html for more information.
+
 ### Install pixelwise_segmentation_SBB
 
     # Install requirements.
