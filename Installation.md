@@ -28,12 +28,12 @@ See https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/i
 ### Install pixelwise_segmentation_SBB
 
     # Install requirements.
-    pip install keras sacred seaborn
+    pip install keras sacred seaborn tqdm # cv2?
 
     # Get code.
-    mkdir -p $HOME/src/github/qurator
-    cd $HOME/src/github/qurator
-    git clone https://github.com/qurator/pixelwise_segmentation_SBB.git
+    mkdir -p $HOME/src/github/qurator-spk
+    cd $HOME/src/github/qurator-spk
+    git clone https://github.com/qurator-spk/pixelwise_segmentation_SBB.git
 
 ### Install OCR-D components
 
