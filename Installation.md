@@ -1,5 +1,7 @@
 ## OCR-D Installation on NVIDIA Jetson Nano and Xavier
 
+### Install TensorFlow
+
 Several OCR related tools use TensorFlow for Python 3. Installation can be tricky for ARM systems. These commands install TensorFlow with NVIDIA GPU support.
 
 Install required packages for your Linux distribution.
@@ -20,3 +22,30 @@ Now install the Python modules for TensorFlow.
     pip install gast==0.2.2 "tensorboard<1.15.0" "tensorflow-estimator<1.15.0rc0"
     # Install NVIDIA TensorFlow with GPU support for Nano and Xavier.
     pip install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v42 tensorflow-gpu
+
+### Install pixelwise_segmentation_SBB
+
+    # Install requirements.
+    pip install keras sacred seaborn
+
+    # Get code.
+    mkdir -p $HOME/src/github/qurator
+    cd $HOME/src/github/qurator
+    git clone https://github.com/qurator/pixelwise_segmentation_SBB.git
+
+### Install OCR-D components
+
+    # Get code.
+    mkdir -p $HOME/src/github/sirfz
+    cd $HOME/src/github/sirfz
+    git clone https://github.com/sirfz/tesserocr.git
+    mkdir -p $HOME/src/github/OCR-D
+    cd $HOME/src/github/OCR-D
+    git clone https://github.com/OCR-D/core.git
+    git clone https://github.com/OCR-D/ocrd_calamari.git
+    git clone https://github.com/OCR-D/ocrd_keraslm.git
+    git clone https://github.com/OCR-D/ocrd_kraken.git
+    git clone https://github.com/OCR-D/ocrd_ocropy.git
+    git clone https://github.com/OCR-D/ocrd_olena.git
+    git clone https://github.com/OCR-D/ocrd_segment.git
+    git clone https://github.com/OCR-D/ocrd_tesserocr.git
