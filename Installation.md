@@ -27,6 +27,8 @@ See https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/i
 
 ### Install pixelwise_segmentation_SBB
 
+This is currently incomplete and not working because the required Python module `cv2` (OpenCV) is missing for ARM.
+
     # Install requirements.
     pip install keras sacred seaborn tqdm # cv2?
 
