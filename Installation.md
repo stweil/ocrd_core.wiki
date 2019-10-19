@@ -52,12 +52,31 @@ This is currently incomplete and not working because the required Python module 
     cd $HOME/src/github/qurator-spk
     git clone https://github.com/qurator-spk/pixelwise_segmentation_SBB.git
 
-### Install OCR-D components
+### Install OCR-D components and required software
 
-    # Get code.
+#### Install required packages
+
+The Python3 module `ocrd-kraken` requires the Python3 module `clstm` which needs the `swig` executable.
+`libeigen3-dev` is needed for building `clstm`. TODO: Building `clstm` still fails.
+
+    # Debian / Ubuntu
+    sudo apt install libeigen3-dev swig
+
+#### Install Tesseract
+
+Either install Tesseract 4.1 from your Linux distribution or build Tesseract 5 from the sources.
+
+#### Install Python3 module tesserocr
+
+    # Get code and install from latest code (required for Tesseract 5).
     mkdir -p $HOME/src/github/sirfz
     cd $HOME/src/github/sirfz
     git clone https://github.com/sirfz/tesserocr.git
+    cd tesserocr
+    pip install .
+
+#### Install OCR-D components
+
     mkdir -p $HOME/src/github/OCR-D
     cd $HOME/src/github/OCR-D
     git clone https://github.com/OCR-D/core.git
@@ -68,3 +87,5 @@ This is currently incomplete and not working because the required Python module 
     git clone https://github.com/OCR-D/ocrd_olena.git
     git clone https://github.com/OCR-D/ocrd_segment.git
     git clone https://github.com/OCR-D/ocrd_tesserocr.git
+
+    pip install ocrd ocrd-kraken
