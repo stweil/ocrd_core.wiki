@@ -59,8 +59,8 @@ This is currently incomplete and not working because the required Python module 
 The Python3 module `ocrd-kraken` requires the Python3 module `clstm` which needs the `swig` executable.
 `libeigen3-dev` is needed for building `clstm`. TODO: Building `clstm` still fails.
 
-    # Debian / Ubuntu
-    sudo apt install libeigen3-dev swig
+    # Debian / Ubuntu packages needed for clstm
+    sudo apt install libeigen3-dev protobuf-compiler swig
 
 #### Install Tesseract
 
