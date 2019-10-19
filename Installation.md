@@ -1,5 +1,12 @@
 ## OCR-D Installation on NVIDIA Jetson Nano and Xavier
 
+### Install Python3 module venv
+
+It is highly recommended to use a virtual environment for all Python modules.
+Install the Python3 module `venv` to support this.
+
+    sudo apt install python3-venv
+
 ### Install TensorFlow
 
 Several OCR related tools use TensorFlow for Python 3. Installation can be tricky for ARM systems. These commands install TensorFlow with NVIDIA GPU support.
