@@ -1,11 +1,19 @@
 ## OCR-D Installation on NVIDIA Jetson Nano and Xavier
 
-### Install Python3 module venv
+### Basic installations
+
+#### Install Python3 module venv
 
 It is highly recommended to use a virtual environment for all Python modules.
 Install the Python3 module `venv` to support this.
 
     sudo apt install python3-venv
+
+#### Install Python3 development package
+
+It is needed for building `tesserocr` and maybe other Python3 modules.
+
+    sudo apt install libpython3.7-dev
 
 ### Install TensorFlow
 
