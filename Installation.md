@@ -86,6 +86,10 @@ Either install Tesseract 4.1 from your Linux distribution or build Tesseract 5 f
     git clone https://github.com/OCR-D/ocrd_ocropy.git
     git clone https://github.com/OCR-D/ocrd_olena.git
     git clone https://github.com/OCR-D/ocrd_segment.git
+    # Install ocrd_tesserocr from source.
     git clone https://github.com/OCR-D/ocrd_tesserocr.git
+    cd ocrd_tesserocr
+    pip install .
+    cd ..
 
-    pip install ocrd ocrd-kraken
+    pip install ocrd ocrd-kraken ocrd-ocropy
