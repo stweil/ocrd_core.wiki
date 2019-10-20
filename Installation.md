@@ -13,7 +13,7 @@ Install the Python3 module `venv` to support this.
 
 It is needed for building `tesserocr` and maybe other Python3 modules.
 
-    sudo apt install libpython3.7-dev
+    sudo apt install libpython3-dev
 
 ### Install TensorFlow
 
